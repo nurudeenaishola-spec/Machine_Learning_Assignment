@@ -107,8 +107,8 @@ Outlier Detection
 ## Technologies and Libraries
 
 The following tools and libraries are used throughout the exercises:
-|:---|:---| 
 | Technology | Purpose | 
+|:---|:---| 
 | Python | Programming language | 
 | Google Colab | Notebook development environment | 
 | NumPy | Numerical computations | 
