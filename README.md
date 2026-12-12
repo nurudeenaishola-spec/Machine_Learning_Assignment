@@ -110,11 +110,11 @@ The following tools and libraries are used throughout the exercises:
 |:---|:---| 
 | Technology | Purpose | 
 | Python | Programming language | 
-| Google Colab| Notebook development environment | 
+| Google Colab | Notebook development environment | 
 | NumPy | Numerical computations | 
 | pandas | Data manipulation and analysis | 
-| Matplotlib| Data visualisation | 
-| Jupyter Notebook| Interactive coding and documentation | 
+| Matplotlib | Data visualisation | 
+| Jupyter Notebook | Interactive coding and documentation | 
 | GitHub | Version control and project hosting | 
 
 ---
