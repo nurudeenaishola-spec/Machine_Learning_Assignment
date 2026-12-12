@@ -1,6 +1,6 @@
-Machine Learning Assignments
+# Machine Learning Assignments
 
-Working with Numerical Data
+## Working with Numerical Data
 
 A collection of practical exercises and data analysis projects completed as part of the Introduction to Machine Learning course.
 
@@ -8,19 +8,20 @@ This repository focuses on understanding numerical data, performing statistical 
 
 ---
 
-Course Information
+## Course Information
 
-Description| Details
-Course| Introduction to Machine Learning
-Module| Data Preparation and Exploration
-Topic| Working with Numerical Data
-Reference| Google Machine Learning Crash Course
-Platform| Google Colab
-Programming Language| Python
+| Description | Details | 
+|:---|:---| 
+| Course | Introduction to Machine Learning | 
+| Module | Data Preparation and Exploration | 
+| Topic | Working with Numerical Data | 
+| Reference | Google Machine Learning Crash Course | 
+| Platform | Google Colab | 
+| Programming Language | Python | 
 
 ---
 
-Project Objectives
+## Project Objectives
 
 The objectives of this assignment are to:
 
@@ -33,11 +34,11 @@ The objectives of this assignment are to:
 
 ---
 
-Repository Contents
+## Repository Contents
 
 This repository contains three main Jupyter Notebook exercises.
 
-1. Google Programming Exercise A: Get Statistics on a Dataset
+### 1. Google Programming Exercise A: Get Statistics on a Dataset
 
 File: "Exercise_A_Get_Statistics.ipynb"
 
@@ -51,7 +52,7 @@ Key activities include:
 - Identifying columns that may contain potential outliers.
 - Interpreting statistical results.
 
-2. Google Programming Exercise B: Find the Bad Part of the Dataset
+### 2. Google Programming Exercise B: Find the Bad Part of the Dataset
 
 File: "Exercise_B_Find_Bad_Data.ipynb"
 
@@ -64,7 +65,7 @@ Key activities include:
 - Using visual and mathematical techniques.
 - Understanding how incorrectly recorded values can affect data analysis and machine learning.
 
-3. Practical Data Analysis: Student Performance Dataset
+### 3. Practical Data Analysis: Student Performance Dataset
 
 File: "Machine_Learning_Assignment.ipynb"
 
@@ -103,22 +104,22 @@ Outlier Detection
 
 ---
 
-Technologies and Libraries
+## Technologies and Libraries
 
 The following tools and libraries are used throughout the exercises:
-
-Technology| Purpose
-Python| Programming language
-Google Colab| Notebook development environment
-NumPy| Numerical computations
-pandas| Data manipulation and analysis
-Matplotlib| Data visualisation
-Jupyter Notebook| Interactive coding and documentation
-GitHub| Version control and project hosting
+|:---|:---| 
+| Technology | Purpose | 
+| Python | Programming language | 
+| Google Colab| Notebook development environment | 
+| NumPy | Numerical computations | 
+| pandas | Data manipulation and analysis | 
+| Matplotlib| Data visualisation | 
+| Jupyter Notebook| Interactive coding and documentation | 
+| GitHub | Version control and project hosting | 
 
 ---
 
-Key Concepts Covered
+## Key Concepts Covered
 
 - Numerical Data
 - Descriptive Statistics
@@ -134,7 +135,7 @@ Key Concepts Covered
 
 ---
 
-How to Run the Notebooks
+## How to Run the Notebooks
 
 1. Clone or download this repository.
 2. Open "Google Colab" (https://colab.research.google.com/).
@@ -144,7 +145,7 @@ How to Run the Notebooks
 
 ---
 
-Learning Outcomes
+## Learning Outcomes
 
 Through these exercises, I gained practical experience in:
 
@@ -156,14 +157,14 @@ Through these exercises, I gained practical experience in:
 
 ---
 
-Acknowledgement
+## Acknowledgement
 The Google programming exercises are based on the "Google Machine Learning Crash Course" (https://developers.google.com/machine-learning/crash-course/numerical-data/programming-exercises).
 
 The practical data analysis uses the student-performance dataset provided by the course instructor.
 
 ---
 
-Author
+## Author
 
 Computer Engineering Student
 
