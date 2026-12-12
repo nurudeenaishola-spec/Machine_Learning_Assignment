@@ -1,6 +1,6 @@
-##Machine Learning Assignments
+Machine Learning Assignments
 
-##Working with Numerical Data
+Working with Numerical Data
 
 A collection of practical exercises and data analysis projects completed as part of the Introduction to Machine Learning course.
 
